@@ -149,6 +149,7 @@ tools:
   revisions:
   - 048390db1932
   - 2e667f0ec33c
+  - bccd2dd41f18
   - da9ebef968bd
   - e969a182e3cb
   - ef46866326ef
@@ -175,12 +176,14 @@ tools:
 - name: pepquery2_show_sets
   owner: galaxyp
   revisions:
+  - aebd150fd138
   - d39a43a076fc
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: pepquery2_index
   owner: galaxyp
   revisions:
+  - 88fd1654fabd
   - c56ca72c129e
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics

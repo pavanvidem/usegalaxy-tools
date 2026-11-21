@@ -27,6 +27,7 @@ tools:
   - 09855551d713
   - 0fc0f9cf035a
   - 28433faa6e42
+  - 534814b64234
   - bd0e53f3a891
   - ca6d970d931c
   tool_panel_section_id: annotation
@@ -157,6 +158,7 @@ tools:
 - name: repeat_masker
   owner: bgruening
   revisions:
+  - 31763a56f1d7
   - 39b40a9a6296
   - 3f987772e283
   - 438f65cb1d14
@@ -212,6 +214,7 @@ tools:
   - 6611881d27ce
   - 67b793424b0c
   - 8ada50a892fa
+  - 8fbb0629a99d
   - a77f693df58c
   - ff65a73f5379
   tool_panel_section_id: annotation
@@ -318,6 +321,7 @@ tools:
   revisions:
   - 012171ba9fce
   - 42b38f6d9f68
+  - 92390a2cbb12
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation
 - name: find_nested_alt_orfs
@@ -399,6 +403,7 @@ tools:
   - 0ceb9fb0f4ce
   - 1f89eeba299a
   - 54acd5139cab
+  - 630e1f44a843
   - 640c0b8cc8bf
   - 948903a8555d
   tool_panel_section_id: annotation
@@ -598,5 +603,6 @@ tools:
   owner: iuc
   revisions:
   - 59d308975e63
+  - cfe8742b704e
   tool_panel_section_id: annotation
   tool_panel_section_label: Annotation

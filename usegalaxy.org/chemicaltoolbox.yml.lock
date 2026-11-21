@@ -518,6 +518,7 @@ tools:
   revisions:
   - 75ee9c410951
   - 7672039a0bb0
+  - aa62ff7e28b5
   tool_panel_section_id: chemicaltoolbox
   tool_panel_section_label: ChemicalToolBox
 - name: openbabel_genprop
@@ -835,6 +836,7 @@ tools:
 - name: qcxms_neutral_run
   owner: recetox
   revisions:
+  - 3862d7fc6f7e
   - 475bbef634d4
   tool_panel_section_id: chemicaltoolbox
   tool_panel_section_label: ChemicalToolBox

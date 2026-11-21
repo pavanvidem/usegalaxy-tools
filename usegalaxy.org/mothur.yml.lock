@@ -39,6 +39,7 @@ tools:
   revisions:
   - 02a42e3fa758
   - 03b326e1f6a1
+  - 3002931849fb
   - 583af69719db
   - ac151f3a8f94
   - ba2b321b6b64
@@ -80,6 +81,7 @@ tools:
   revisions:
   - 09f802a2c3fa
   - 136cb4f4b996
+  - 727ccadbbe7f
   - 7cb9b120fd44
   - 88c441e56578
   tool_panel_section_id: mothur
@@ -147,6 +149,7 @@ tools:
   - 50751118a506
   - 545234c1d925
   - 74c8ebee088c
+  - 7b5a34bcd323
   - 81df36f90a1b
   - 8c18ced5e8c3
   tool_panel_section_id: mothur
@@ -196,6 +199,7 @@ tools:
   owner: iuc
   revisions:
   - 246519916e6a
+  - b2cea242e60e
   - cd7b11709aa9
   - d850b4b9659d
   - fa40dca23957
@@ -215,6 +219,7 @@ tools:
 - name: mothur_shhh_seqs
   owner: iuc
   revisions:
+  - 02bc40f239a6
   - 60d8636adf3e
   - 6ee54b761c3c
   - aa189387c19c
@@ -265,6 +270,7 @@ tools:
 - name: mothur_screen_seqs
   owner: iuc
   revisions:
+  - 459504eae473
   - 595419d427b6
   - 63b74bfc8052
   - 94d8dbac60d8
@@ -298,6 +304,7 @@ tools:
   - 189db1a23e9a
   - 196b1583580a
   - 2531a323f0c2
+  - 526e9d5c41cb
   - 7b6e00f6c21f
   - 9ac808d4e0b5
   tool_panel_section_id: mothur
@@ -368,6 +375,7 @@ tools:
   - 2175b62675ed
   - 419266a5e29e
   - 50312cd2fc7a
+  - 569c9e869506
   - 64c70653e86d
   - 76149f899b5c
   tool_panel_section_id: mothur
@@ -409,6 +417,7 @@ tools:
   - 20b1d5bb66d0
   - 3868f54b097e
   - 5a9bf07c250c
+  - bdb08b0ab68e
   - c76d9ea84d39
   - c7d41770f4ce
   tool_panel_section_id: mothur
@@ -421,6 +430,7 @@ tools:
   - 482d26a40589
   - 644d8a3af62d
   - 7dba7376870c
+  - b1a4076ff7a7
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_pcoa
@@ -466,6 +476,7 @@ tools:
 - name: mothur_pairwise_seqs
   owner: iuc
   revisions:
+  - 20a83f7953cf
   - 4a73df58d56b
   - 8f31cb68e5bf
   - bc53948e3666
@@ -509,6 +520,7 @@ tools:
   - 3cc04a065490
   - 98f1cc2bc428
   - a81680d1db78
+  - d47bdfd375d3
   - f36dc56e8a2b
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
@@ -546,6 +558,7 @@ tools:
   revisions:
   - 26ddda2d2462
   - 4484fe89e1a5
+  - 782d1daf6de1
   - b562d71b9508
   - ec717c8dce9b
   tool_panel_section_id: mothur
@@ -626,6 +639,7 @@ tools:
   - 37af7f0540e5
   - 7ea39cdd3c5d
   - afc13b55ead3
+  - ef26cddb88ce
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_make_fastq
@@ -655,6 +669,7 @@ tools:
   - 4b72b6c43327
   - 4e9136c2c4c3
   - 7238968f58f7
+  - befee5e7649d
   - c3203178c41f
   - f65c34178487
   tool_panel_section_id: mothur
@@ -674,6 +689,7 @@ tools:
   owner: iuc
   revisions:
   - 3612e382d294
+  - 7cb3375f204c
   - 9b600578c108
   - dd84878a5f99
   - ea1a32c7927e
@@ -716,6 +732,7 @@ tools:
   - 1c6dadf7bc72
   - 39750697d7a6
   - a224c578d941
+  - d32338334244
   - f3e6f88445fb
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
@@ -747,6 +764,7 @@ tools:
   - 83d3c6dba0b1
   - 921a072b8552
   - aeacbc9d5333
+  - e37a56f84a5a
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_get_sharedseqs
@@ -772,6 +790,7 @@ tools:
 - name: mothur_get_sabund
   owner: iuc
   revisions:
+  - 05f962d112ec
   - 132ec4ee9d17
   - a41ba5f5f6b8
   - c550ce2ebe1f
@@ -809,6 +828,7 @@ tools:
 - name: mothur_get_oturep
   owner: iuc
   revisions:
+  - 07103e0ab1b2
   - 1e1a6eaae624
   - 305ce07a4b16
   - 648b3da84b07
@@ -827,6 +847,7 @@ tools:
 - name: mothur_get_otulabels
   owner: iuc
   revisions:
+  - 5bd7db28a790
   - 630ad54722c6
   - 6b173f5aa3ca
   - fbd1d5bf02bf
@@ -849,6 +870,7 @@ tools:
   - 563718e09fa8
   - 65853cd9ac99
   - 6fbd83d3a29f
+  - 88e62e651e52
   - b2b145255ece
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
@@ -886,6 +908,7 @@ tools:
   owner: iuc
   revisions:
   - 10005fd5ad53
+  - 12627690fed0
   - 6936b18e2a9e
   - c8fbbada97dc
   - d1fba6b01a90
@@ -943,6 +966,7 @@ tools:
   owner: iuc
   revisions:
   - 1a899fec55e1
+  - 2bd65799fcd0
   - 3e2ca0c67e9d
   - 418100660ba3
   - 5d6d9f0d0652
@@ -984,6 +1008,7 @@ tools:
 - name: mothur_degap_seqs
   owner: iuc
   revisions:
+  - 0859eb4837ad
   - 1cbf0af70205
   - 2393ecc7387c
   - 6f08af23888a
@@ -1072,6 +1097,7 @@ tools:
 - name: mothur_cluster
   owner: iuc
   revisions:
+  - 0602bedce82b
   - 1b695ad32179
   - 3bb756df109c
   - 528f950d1044
@@ -1115,6 +1141,7 @@ tools:
   owner: iuc
   revisions:
   - 20e764494303
+  - 5ba0fb23e4fb
   - 7ad44d831a1f
   - a735e855f28f
   - ad924a6328cc
