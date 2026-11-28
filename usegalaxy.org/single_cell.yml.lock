@@ -142,6 +142,7 @@ tools:
   - 6f143dfe902a
   - 923dcc644832
   - 93dd15e13e6a
+  - a82bed364e1a
   - ae1e5d9d8972
   - cfc3f5a57dc6
   - d330b3082107
@@ -158,6 +159,7 @@ tools:
   - 383dcb0500f9
   - 39e945f0b2c1
   - 6f0d0c784f09
+  - 8d71879034eb
   - afe044e6bc93
   - ee98d611afc6
   tool_panel_section_id: single_cell
@@ -167,6 +169,7 @@ tools:
   revisions:
   - 3d748954434b
   - 43cb7b5a6fe7
+  - 4f52a1835164
   - 7e8c677a7b71
   - 8db95f488f0f
   - be1fdce914c6
@@ -178,6 +181,7 @@ tools:
 - name: modify_loom
   owner: iuc
   revisions:
+  - 03a479581820
   - 0f1aaff9b22d
   - 4b0adaa31c95
   - 59be31ac9dc3
@@ -193,6 +197,7 @@ tools:
   owner: iuc
   revisions:
   - 2c1200fba922
+  - 2ee6ff4d70fc
   - a9caad671439
   - cdf4443d5625
   - cfe1e6c28d95
@@ -203,6 +208,7 @@ tools:
   revisions:
   - 0bff0ee0683a
   - 49776718ae90
+  - 713f9dd0f77e
   - 7e014059a88d
   - a4b734cd253b
   - c4f39bf4a068
@@ -213,6 +219,7 @@ tools:
   revisions:
   - 43c146e25a43
   - 7608d5faee41
+  - 81aacdf3a656
   - 8b917923f7d4
   - b83fbc90161e
   - d45f092caf24
@@ -225,6 +232,7 @@ tools:
   - 41f34e925bd5
   - be4646256624
   - c7ddb719554d
+  - debffa24f4b1
   - f3eb2291da05
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -236,6 +244,7 @@ tools:
   - 6e90c8adf84f
   - a6821f856a1e
   - c8434a623268
+  - fb7906aa5791
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: raceid_trajectory
@@ -244,6 +253,7 @@ tools:
   - 2af7c5086a96
   - 2bfd55b87af3
   - 44b935f2271b
+  - 51e0736263e4
   - 72979cac22b2
   - e93b008c637a
   tool_panel_section_id: single_cell
@@ -548,6 +558,7 @@ tools:
   owner: iuc
   revisions:
   - 29f5f25b9935
+  - 4f1baeda3aca
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: sinto_barcode
@@ -655,6 +666,7 @@ tools:
 - name: snapatac2_preprocessing
   owner: iuc
   revisions:
+  - 20c4011e1458
   - 48d9421bf176
   - 4ecdea4cbea1
   - c5c94e01a1b5
@@ -704,6 +716,7 @@ tools:
   owner: iuc
   revisions:
   - 6bccf5f85f92
+  - 7505f6dae719
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: seurat_reduce_dimension

@@ -7,6 +7,7 @@ tools:
   owner: iuc
   revisions:
   - 27673f5b5343
+  - 28e85c2ef178
   - 359e043a285c
   - 767943cd85bf
   - 7ecb45126cd2
@@ -17,6 +18,7 @@ tools:
 - name: bbgbigwig
   owner: iuc
   revisions:
+  - 2d24e59a351a
   - b95435276746
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
@@ -53,6 +55,7 @@ tools:
   revisions:
   - 02a5f43cd5d1
   - 191e43b329f6
+  - 4ba5af45b658
   - 77b41c89d856
   - 8979c288aefb
   - e282bc27be9a
@@ -63,6 +66,7 @@ tools:
   revisions:
   - 2dcfbbf9071a
   - 68f57cc8fad0
+  - 6fe60ee81d7a
   - 78fb18899c99
   - b8cdc0507586
   tool_panel_section_id: convert_formats
@@ -72,6 +76,7 @@ tools:
   revisions:
   - 297962e79f39
   - 4844c1810c16
+  - 5e0a8c02887c
   - a64c24430f5e
   - ac3fed111eb6
   tool_panel_section_id: convert_formats
@@ -82,6 +87,7 @@ tools:
   - 43807a65369f
   - 4b347702c4aa
   - 614a63f14adf
+  - 9af11085c5c6
   - ccf4e1d1fcbe
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
@@ -99,6 +105,7 @@ tools:
   - 158b5b2a164a
   - 60ca8d013263
   - 6ee334657360
+  - 908df9a9f86b
   - e13f565068d6
   - e5340c09200a
   tool_panel_section_id: convert_formats
@@ -108,6 +115,7 @@ tools:
   revisions:
   - 50b7875a49d0
   - 91efc13d3ec1
+  - b1c12a94db6f
   - cdbdce00f5f6
   - ee86b27291b5
   - f4a70882a71b
@@ -216,6 +224,7 @@ tools:
   - 3e81299dfce3
   - 601575b847c0
   - 8dbc700cb940
+  - db7c0226ebd9
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
 - name: msconvert
@@ -233,6 +242,7 @@ tools:
   owner: iuc
   revisions:
   - 98704d357ede
+  - 99390cf2f6a9
   - a2f83a375bf2
   - fa49730d1d4b
   tool_panel_section_id: convert_formats
@@ -248,6 +258,7 @@ tools:
 - name: tooldistillator
   owner: iuc
   revisions:
+  - 4ac5179f245c
   - 65a69de1e294
   - 66617be450bd
   - 8d6686664021
@@ -268,6 +279,7 @@ tools:
 - name: ucsc_maftoaxt
   owner: iuc
   revisions:
+  - 3191e6dd3a23
   - 3a4256d4f079
   - a6540beef35f
   tool_panel_section_id: convert_formats
@@ -276,6 +288,7 @@ tools:
   owner: iuc
   revisions:
   - 31a442afee19
+  - 66c6bc690c0e
   - 8990ed3ff747
   - f063c97a7f8f
   tool_panel_section_id: convert_formats
@@ -285,6 +298,7 @@ tools:
   revisions:
   - 3c19c84fbce2
   - a40dd4fd3096
+  - c8eefc6bf631
   - d9965e143053
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats
@@ -292,5 +306,6 @@ tools:
   owner: iuc
   revisions:
   - 55efc5c37c16
+  - da5c7dbd14b9
   tool_panel_section_id: convert_formats
   tool_panel_section_label: Convert Formats

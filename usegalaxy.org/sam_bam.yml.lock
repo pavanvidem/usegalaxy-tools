@@ -6,6 +6,7 @@ tools:
 - name: samtools_sort
   owner: devteam
   revisions:
+  - 2ce517eb9af2
   - 6c2c1836728b
   - a577ea614bed
   - d54a4df48867
@@ -15,6 +16,7 @@ tools:
 - name: samtools_mpileup
   owner: devteam
   revisions:
+  - 0668270db5ba
   - 9da0311ab1dd
   - b61f5d6a7f25
   - fa7ad9b89f4a
@@ -65,6 +67,7 @@ tools:
   owner: devteam
   revisions:
   - 06dc50b7b711
+  - 26a85f18dc69
   - 26b4f9f98aca
   - 3d873744df7e
   - 92ec40abcdcf
@@ -268,6 +271,7 @@ tools:
   owner: iuc
   revisions:
   - 36677f429310
+  - 37c8eb55315d
   - 65a38e8c8e2a
   - 740ce0a18f0d
   - 8890e2d4c068

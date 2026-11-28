@@ -211,6 +211,7 @@ tools:
   revisions:
   - 10d8b43176a9
   - 4d2b77fd7a28
+  - af2839737b00
   - fc36cfd19834
   tool_panel_section_id: chemicaltoolbox
   tool_panel_section_label: ChemicalToolBox
@@ -342,6 +343,7 @@ tools:
 - name: openbabel_addh
   owner: bgruening
   revisions:
+  - 6da72bb13a05
   - 6e4b7e0c61a6
   - 7b6fd1c273cd
   tool_panel_section_id: chemicaltoolbox
@@ -565,6 +567,7 @@ tools:
   revisions:
   - 2c5c7da26e08
   - 8302ab092300
+  - d5ad79cfa0ae
   tool_panel_section_id: chemicaltoolbox
   tool_panel_section_label: ChemicalToolBox
 - name: rdock_rbcavity
@@ -835,6 +838,7 @@ tools:
 - name: qcxms_neutral_run
   owner: recetox
   revisions:
+  - 3862d7fc6f7e
   - 475bbef634d4
   tool_panel_section_id: chemicaltoolbox
   tool_panel_section_label: ChemicalToolBox
@@ -848,5 +852,6 @@ tools:
   owner: recetox
   revisions:
   - 0109f244d25a
+  - d488b9391103
   tool_panel_section_id: chemicaltoolbox
   tool_panel_section_label: ChemicalToolBox

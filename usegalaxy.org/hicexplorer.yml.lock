@@ -9,12 +9,14 @@ tools:
   - 01c37e54e86e
   - 952abbc4b1de
   - c3ffb2c1e314
+  - e0bf4c323e9d
   - fb7068d30ec9
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_chicdifferentialtest
   owner: bgruening
   revisions:
+  - 047e75f47337
   - 45828071edc3
   - 57aeaf6b237d
   - 9d42a6133690
@@ -105,6 +107,7 @@ tools:
 - name: hicexplorer_hicadjustmatrix
   owner: bgruening
   revisions:
+  - 1151da933afd
   - 2dccb6bb0add
   - 782bdcb775fb
   - e06265d204f6
@@ -188,6 +191,7 @@ tools:
   revisions:
   - 0410b6aada45
   - 4375e25de06a
+  - 6a3f6054eb24
   - bf9379529c3e
   - ffc33339cd3e
   tool_panel_section_id: hicexplorer
@@ -225,6 +229,7 @@ tools:
   - 3e5c86c2f80d
   - 409396ea5cf0
   - 7f7c6ead2d0d
+  - 9a02ac4d4f6e
   - bb8849fca57c
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
@@ -252,6 +257,7 @@ tools:
   - 4b194e675916
   - b376ef118807
   - b6b8c8672756
+  - d4a950e80002
   - febfddb0b3e8
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
@@ -268,6 +274,7 @@ tools:
   owner: bgruening
   revisions:
   - 11fa44ee0603
+  - 25c8de0997f8
   - 977dc15add20
   - 9d93c8fbe0a6
   - f72063d9426b
@@ -294,6 +301,7 @@ tools:
 - name: hicexplorer_hicplotaverageregions
   owner: bgruening
   revisions:
+  - 333c4b2f2581
   - 3f1b286a5c34
   - 9b383d429659
   - dd9988943f53
@@ -371,6 +379,7 @@ tools:
   revisions:
   - 1de2276f633f
   - 27fe5cd1729c
+  - c7ee75442b80
   - df64cc4dfb4d
   - f36828ebdc54
   tool_panel_section_id: hicexplorer
@@ -418,6 +427,7 @@ tools:
   owner: iuc
   revisions:
   - 33b1c99cc709
+  - 38ece0c4e316
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
 - name: schicexplorer_schiccorrectmatrices
@@ -435,6 +445,7 @@ tools:
 - name: schicexplorer_schicdemultiplex
   owner: iuc
   revisions:
+  - a49faacc7c1f
   - f224fc9af1d3
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
